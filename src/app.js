@@ -30,6 +30,9 @@ app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/files', fileRoutes);
+app.get('/', (req, res) => {
+  res.send('W2PPro backend is running');
+});
 
 // Global error handler
 app.use(errorHandler);

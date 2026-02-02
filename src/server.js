@@ -1,6 +1,6 @@
 const app = require('./app');
-const config = require('./core/config');
+const port = process.env.PORT || 3000;
 
-app.listen(config.PORT, () => {
-  console.log(`W2PPro backend running on port ${config.PORT}`);
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
 });
